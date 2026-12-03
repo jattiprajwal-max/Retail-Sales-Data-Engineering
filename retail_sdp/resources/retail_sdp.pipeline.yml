@@ -12,3 +12,4 @@ resources:
       root_path: ../src/retail_sdp
       schema: default
       serverless: true
+      parent_path: ../src/retail_sdp
