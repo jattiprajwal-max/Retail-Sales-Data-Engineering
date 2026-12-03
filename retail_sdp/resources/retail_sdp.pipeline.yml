@@ -1,0 +1,14 @@
+resources:
+  pipelines:
+    retail_sdp:
+      name: retail_sdp
+      libraries:
+        - glob:
+            include: ../src/retail_sdp/transformations/**
+      catalog: workspace
+      channel: CURRENT
+      continuous: false
+      photon: true
+      root_path: ../src/retail_sdp
+      schema: default
+      serverless: true
